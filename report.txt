@@ -1,0 +1,49 @@
+creating folder structure ...
+
+mkdir -p git-assignment/project1
+cd git-assignment
+mkdir screenshots
+
+
+Task 1:-
+
+PS D:\git assignment\git-assignment> git --version                                  
+>> git config --global user.name "SOLOHUNTERr"
+>> git config --global user.email "krishnabaliyan10@gmail.com"
+>> git config --global color.ui auto
+>> git config --list
+git version 2.52.0.windows.1
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=schannel
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+pull.rebase=false
+credential.helper=manager
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=master
+user.name=SOLOHUNTERr
+user.email=krishnabaliyan10@gmail.com
+color.ui=auto
+(END)
+
+task 2 :
+
+cd git-assignment
+cd project1
+git init
+echo "# Project1\nA this is the project that shows how to use github." > README.md
+git add README.md
+git commit -m "Initial commit: add README"
+
+adding initial commits 
+
+PS D:\git assignment\git-assignment\project1> git rev-parse --short HEAD
+0e69563
+PS D:\git assignment\git-assignment\project1> git log --oneline 
+0e69563 (HEAD -> master) Initial commit: add README
+
